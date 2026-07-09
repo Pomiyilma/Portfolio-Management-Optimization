@@ -23,7 +23,7 @@ share/python-wheels/
 .installed.cfg
 *.egg
 
-# Virtual Environments (Crucial to ignore local virtual environment)
+# Virtual Environments
 .venv/
 venv/
 ENV/
